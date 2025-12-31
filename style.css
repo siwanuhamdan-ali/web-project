@@ -1,0 +1,228 @@
+.Container{
+    width: 990px;
+    height: 1380px;
+    /* border: 1px solid; */
+}
+.Header{
+    width: 400px;
+    height: 100px;
+    background-color:rgba(138, 196, 157, 0.685);
+    text-align: center;
+    /* border: 1px solid; */
+    float: left;
+}
+.Menu{
+    width: 586px;
+    height: 100px;
+    background-color:rgba(138, 196, 157, 0.685);
+    /* border: 1px solid; */
+    float: left;   
+}
+.Menu a{
+    justify-content: space-between;
+    margin-left:70px;
+    padding: 10px 15px 10px;
+    text-decoration: none;
+    position: relative;
+    top: 40px;
+}
+.Menu a:hover{
+    background-color:darkgray;
+
+}
+.Picture{
+    width: 990px;
+    height: 500px;
+ 
+    /* border: 1px solid; */
+    }
+    .Picture a{
+        box-sizing: border-box;
+        text-decoration: none;
+    }
+.mm{
+    width: 400px;
+    height: 399px;
+    /* margin-top: 100px; */
+   background-color: lightblue;
+   text-align: center;
+    /* border: 1px solid; */
+    color: hsla(120, 62%, 12%, 0.993);
+    float: left;
+}
+.ff{
+    box-sizing: border-box;
+    background-color:wheat;
+    width: 100px;
+  margin-left: 140px;
+  border-radius: 10px;
+  margin-top: 30px;
+    height: 30px;
+}
+.pi{
+    width: 585px;
+    height: 399px;
+    /* margin-top: 100px; */
+    /* border: 1px solid; */
+    float: left;
+}
+    .Header1{
+        width: 990px;
+        text-align: center;
+        height: 100px;
+        /* border: 1px solid;    */
+    }
+.bottle{
+    width: 230px;
+    margin-left: 15px;
+    height: 200px;
+    /* border: 1px solid; */
+    float: left;
+}
+.bottle:hover{
+
+transform: rotateY(360deg);
+transition: 2s;
+}
+.Cream{
+    width: 230px;
+    margin-left: 10px;
+    height: 200px;
+    /* border: 1px solid; */
+    float: left; 
+}
+.Cream:hover{
+    transform: rotateY(360deg);
+    transition: 2s;
+}
+.Spray{
+    width: 230px;
+    margin-left: 10px;
+    height: 200px;
+    /* border: 1px solid; */
+    float: left;
+}
+.Spray:hover{
+transform: rotateY(360deg);
+transition: 2s;
+}
+/* .h{
+    width: 230px;
+    margin-left: 10px;
+    height: 200px; */
+    /* border: 1px solid; */
+    /* float: left; 
+}
+.h:hover{
+   transform: scaleY(360deg);
+   transition: 2s;
+} */
+.Pill{
+    width: 230px;
+    margin-left: 15px;
+    height: 50px;
+    /* border: 1px solid; */
+    float: left;
+}
+
+.Antiseptic{
+    width: 230px;
+    margin-left: 10px;
+    height: 50px;
+    /* border: 1px solid; */
+    float: left; 
+}
+.Nasal{
+    width: 230px;
+    margin-left: 10px;
+    height: 50px;
+    /* border: 1px solid; */
+    float: left;  
+}
+.Gluseve{
+    width: 230px;
+    margin-left: 10px;
+    height: 50px;
+    /* border: 1px solid; */
+    float: left; 
+}
+.Mission{
+    width: 327px;
+    height: 200px;
+    text-align: center;
+background-color: rgba(139, 192, 165, 0.5);
+    /* border: 1px solid; */
+    /* margin-top: 255PX; */
+    float: left;
+}
+.text2{
+    margin-top: 30px;
+}
+.Vission{
+    width: 325px;
+    height: 200px;
+    text-align: center;
+    background-color: rgba(139, 192, 165, 0.5);
+    /* border: 1px solid; */
+    /* margin-top: 255PX;  */
+    float: left; 
+}
+.text1{
+    margin-top: 30px;
+}
+.Object{
+    width: 332px;
+    height: 200px;
+    /* border: 1px solid; */
+    text-align: center;
+    background-color: rgba(139, 192, 165, 0.5); 
+  /* margin-top: 255PX;  */
+    float: left;   
+}
+.text3{
+    margin-top: 30px;
+}
+.footer{
+    width: auto;
+    height: 300px;
+    /* border: 1px solid; */
+    background-color: rgba(41, 36, 40, 0.671);
+    margin-top: 455px;
+}
+.footer1{
+    width: 330px; 
+    height: 300px;
+    text-align: center;
+    /* border: 1px solid; */
+    color: white;
+    float: left;
+}
+.footer2{
+    width: 330px; 
+    height: 300px;
+    /* border: 1px solid; */
+    float: left; 
+    color: white;
+}
+.footer3{
+    width: 322px; 
+    height: 300px;
+    text-align: center;
+    /* border: 1px solid; */
+    color: white;
+    float: left;
+}
+.MenuS a{
+    justify-content: space-between;
+    /* margin-left:70px; */
+    padding: 10px 15px 10px;
+    text-decoration: none;
+    color: white;
+    position: relative;
+    top: 40px;
+}     
+.foot{
+    background-color: rgba(41, 36, 40, 0.671);
+    text-align: center;
+    color: white;
+}  
